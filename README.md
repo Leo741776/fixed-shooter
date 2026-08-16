@@ -14,8 +14,8 @@ This is a vertical shoot 'em up game where the player sprite battles waves of sp
 - **State Flow:** GameState.java holds lives (start: 3), score, and high score. The game cycles through: Menu (press Enter) → Playing → Game Over (press Enter to restart, Esc to quit).
 
 ## Screenshots
+
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/7bc92ac1-f74a-4c14-ac07-be2b6a0fae4b" width="30%"/>
-    <img src="https://github.com/user-attachments/assets/d661f5de-2d32-4e5c-bfc0-cd8cf53554d6" width="30%"/>
-    <img src="https://github.com/user-attachments/assets/7fac3d39-8c06-47d4-b062-4060cd0f8254" width="30%"/>
+  <img src="media/1.png" width="45%"/>
+  <img src="media/2.png" width="45%"/>
 </p>
