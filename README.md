@@ -1,6 +1,12 @@
 # 2D Shoot 'Em Up
 This is a vertical shoot 'em up game where the player sprite battles waves of spawning enemies.
 
+## Screenshots
+<p align="center">
+  <img src="media/1.png" width="45%"/>
+  <img src="media/2.png" width="45%"/>
+</p>
+
 ## How to Run
 - From the root directory, run: `mvn javafx:run` (must have Maven installed)
 
@@ -12,10 +18,3 @@ This is a vertical shoot 'em up game where the player sprite battles waves of sp
 - **Collisions:** CollisionUtils.java does padded bounding-box checks. Player projectiles hitting enemies yield +5 score and spawn a 300ms explosion. Enemy/projectile hits on the player cost 1 life.
 - **UI & Audio:** UIManager.java handles the start screen (pulsing prompt, logo), in-game HUD (life icons, score), and game-over overlay. SoundManager.java uses preloaded AudioClip objects (25% volume) for all effects including blaster, explosion, power-up, and game-over sounds.
 - **State Flow:** GameState.java holds lives (start: 3), score, and high score. The game cycles through: Menu (press Enter) → Playing → Game Over (press Enter to restart, Esc to quit).
-
-## Screenshots
-
-<p align="center">
-  <img src="media/1.png" width="45%"/>
-  <img src="media/2.png" width="45%"/>
-</p>
